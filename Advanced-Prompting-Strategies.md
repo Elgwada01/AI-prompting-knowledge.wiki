@@ -3,7 +3,7 @@ Chain-of-Thought, ReAct, Tree-of-Thoughts, Graph-of-Thoughts, Program-of-Thought
 
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Below is a <strong>clear, practical explanation</strong> of the main <em>advanced prompting / reasoning strategies</em> people talk about today. I’ll explain <strong>what each is</strong>, <strong>why it exists</strong>, <strong>how it works</strong>, and <strong>when to use it</strong>, without hype.</p><hr><h2>1. Chain-of-Thought (CoT)</h2><h3>What it is</h3><p>A technique where the model reasons <strong>step by step</strong> before producing a final answer.</p><h3>Core idea</h3><blockquote><p><em>“Think out loud so reasoning errors are less likely.”</em></p></blockquote><h3>How it works</h3><p>You prompt the model to show intermediate reasoning:</p><pre><code class="language-text">Solve step by step.
+<!--StartFragment--><html><head></head><body><p>Below is a <strong>clear, practical explanation</strong> of the main <em>advanced prompting / reasoning strategies</em> people talk about today. I’ll explain <strong>what each is</strong>, <strong>why it exists</strong>, <strong>how it works</strong>, and <strong>when to use it</strong>.</p><hr><h2>1. Chain-of-Thought (CoT)</h2><h3>What it is</h3><p>A technique where the model reasons <strong>step by step</strong> before producing a final answer.</p><h3>Core idea</h3><blockquote><p><em>“Think out loud so reasoning errors are less likely.”</em></p></blockquote><h3>How it works</h3><p>You prompt the model to show intermediate reasoning:</p><pre><code class="language-text">Solve step by step.
 </code></pre><p><strong>Example</strong></p><pre><code>Q: If a train travels 60 km/h for 2 hours, how far?
 A: Step 1: Speed = 60 km/h  
 Step 2: Time = 2 h  
